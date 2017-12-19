@@ -1,15 +1,8 @@
-`
-//code
 
-#include <iostream>
-#include <string>
-
-using namespace std;
-
-int main()
-{
+    //init data
     int x[10] = {1,3,2,4,5,3,6,8,6,9};
-	int y[10] = {3,4,5,6,3,6,1,8,6,7};
+
+    int y[10] = {3,4,5,6,3,6,1,8,6,7};
 
 	//y = mx + n
 	double m = 0;
@@ -51,6 +44,5 @@ int main()
 	}
 
 	cout << m << "  " << n << endl;
-}
 
-`
+    
