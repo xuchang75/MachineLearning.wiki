@@ -46,3 +46,4 @@
 	cout << m << "  " << n << endl;
 
     
+       ![](https://github.com/xuchang75/MachineLearning/blob/master/1.png)
